@@ -1,0 +1,42 @@
+# Python dependencies and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local credentials, runtime data and logs
+.env
+.env.*
+!.env.example
+asr_config.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+logs/
+*.pem
+*.key
+
+# Packaged applications
+release/
+*.exe
+*.zip
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
